@@ -5,6 +5,9 @@ Tela inicial do app de finanças Orbia, desenvolvida na FIAP: saldo disponível,
 ## Como abrir
 Abra o arquivo `index.html` no navegador. É necessário ter internet, pois o Tailwind CSS é carregado por CDN.
 
+# Site publicado
+https://stephanyfelst.github.io/projeto-fintech-html/
+
 ## Estrutura
 - `index.html`: estrutura da página
 - `css/style.css`: estilos próprios
