@@ -1,1 +1,11 @@
+/* Estilos próprios (o resto do visual vem do Tailwind) */
 
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fbf5f7;
+}
+
+/* Fundo do cartão de saldo */
+.cartao-saldo {
+  background: linear-gradient(135deg, #b5165f, #7a1445, #4e1230);
+}
