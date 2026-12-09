@@ -1,2 +1,13 @@
 # Projeto Fintech Fiap
-Tela inicial do sistema Orbia, projeto Fintech da FIAP. Utilizado HTML, CSS e Tailwind.
+
+Tela inicial do app de finanças Orbia, desenvolvida na FIAP: saldo disponível, alerta de saldo baixo, entradas e saídas do mês e movimentações recentes.
+
+## Como abrir
+Abra o arquivo `index.html` no navegador. É necessário ter internet, pois o Tailwind CSS é carregado por CDN.
+
+## Estrutura
+- `index.html`: estrutura da página
+- `css/style.css`: estilos próprios
+
+## Tecnologias
+HTML5, CSS3 e Tailwind CSS.
