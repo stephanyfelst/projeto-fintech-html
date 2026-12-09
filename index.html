@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orbia - Início</title>
+
+  <!-- Tailwind CSS (precisa de internet para carregar) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Nosso CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="text-gray-800">
+
+  <!-- CABEÇALHO -->
+  <header class="border-b border-gray-400 p-4">
+    <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <h1 class="text-3xl font-light text-pink-700">Orbia</h1>
+
+      <nav class="flex gap-4 text-sm">
+        <a href="#" class="font-bold text-pink-700 bg-pink-100 px-3 py-1 rounded-full">Início</a>
+        <a href="#" class="px-3 py-1">Extrato</a>
+        <a href="#" class="px-3 py-1">Resumo</a>
+        <a href="#" class="px-3 py-1">Alertas</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <span>Stephany</span>
+        <span class="w-10 h-10 rounded-full bg-pink-700 text-white flex items-center justify-center">S</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTEÚDO -->
+  <main class="max-w-5xl mx-auto p-4">
+
+    <h2 class="text-2xl font-bold text-pink-700">Olá, Stephany</h2>
+    <p class="mb-6 text-gray-600">Sábado, 10 de Outubro</p>
+
+    <!-- No celular: 1 coluna. No computador (md): 2 colunas -->
+    <div class="grid gap-6 md:grid-cols-2">
+
+      <!-- COLUNA ESQUERDA -->
+      <div class="space-y-6">
+
+        <!-- Saldo -->
+        <section class="cartao-saldo text-white rounded-2xl p-6">
+          <p class="font-bold">Saldo Disponível:</p>
+          <p class="text-4xl font-bold my-3">R$3.000,00</p>
+          <div class="flex flex-wrap gap-3">
+            <a href="#" class="bg-pink-100 text-pink-700 font-bold px-4 py-2 rounded-full">Ver extrato</a>
+            <a href="#" class="border border-pink-100 px-4 py-2 rounded-full">Resumo mensal</a>
+          </div>
+        </section>
+
+        <!-- Alerta -->
+        <section class="bg-pink-100 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 class="font-bold text-pink-700">Alerta de saldo baixo</h3>
+            <p class="text-sm text-pink-700">Aviso abaixo de R$ 500,00</p>
+          </div>
+          <a href="#" class="border border-pink-700 text-pink-700 px-5 py-2 rounded-full">Alterar</a>
+        </section>
+
+      </div>
+
+      <!-- COLUNA DIREITA -->
+      <div class="space-y-6">
+
+        <!-- Entradas e saídas -->
+        <div class="grid gap-4 sm:grid-cols-2">
+          <section class="bg-pink-100 rounded-2xl p-4">
+            <p class="text-sm font-bold">Entradas no mês:</p>
+            <p class="text-xl font-bold text-green-700">+R$ 4.100,00</p>
+          </section>
+
+          <section class="bg-pink-100 rounded-2xl p-4">
+            <p class="text-sm font-bold">Saídas no mês:</p>
+            <p class="text-xl font-bold text-red-600">-R$ 1.100,00</p>
+          </section>
+        </div>
+
+        <!-- Movimentações -->
+        <section class="border-2 border-pink-100 rounded-2xl p-4">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-bold">Movimentações Recentes</h3>
+            <a href="#" class="bg-pink-700 text-white text-sm px-4 py-2 rounded-full">Ver todas</a>
+          </div>
+
+          <ul class="divide-y divide-pink-100">
+            <li class="flex justify-between py-2">
+              <div><p class="font-bold">Farmácia</p><p class="text-xs text-gray-500">Hoje</p></div>
+              <p>-R$ 150,00</p>
+            </li>
+            <li class="flex justify-between py-2">
+              <div><p class="font-bold">Recarga de Celular</p><p class="text-xs text-gray-500">Hoje</p></div>
+              <p>-R$ 30,00</p>
+            </li>
+            <li class="flex justify-between py-2">
+              <div><p class="font-bold">Supermercado</p><p class="text-xs text-gray-500">Ontem</p></div>
+              <p>-R$ 300,00</p>
+            </li>
+            <li class="flex justify-between py-2">
+              <div><p class="font-bold">Pix transferido</p><p class="text-xs text-gray-500">07 out</p></div>
+              <p>-R$ 500,00</p>
+            </li>
+            <li class="flex justify-between py-2">
+              <div><p class="font-bold">Supermercado</p><p class="text-xs text-gray-500">06 out</p></div>
+              <p>-R$ 120,00</p>
+            </li>
+            <li class="flex justify-between py-2">
+              <div><p class="font-bold">Salário</p><p class="text-xs text-gray-500">05 out</p></div>
+              <p class="font-bold text-green-700">+R$ 4.100,00</p>
+            </li>
+          </ul>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
