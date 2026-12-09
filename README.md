@@ -11,3 +11,6 @@ Abra o arquivo `index.html` no navegador. É necessário ter internet, pois o Ta
 
 ## Tecnologias
 HTML5, CSS3 e Tailwind CSS.
+
+## Observações
+A atividade não solicitava o uso de JavaScript, por isso o projeto não utiliza nenhum script próprio. Os botões e links são apenas visuais.
